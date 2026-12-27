@@ -133,7 +133,7 @@ final class GameSceneController: NSObject, SCNSceneRendererDelegate {
     }
 
     private func setupScene() {
-        scene.addChildNode(worldNode)
+        scene.rootNode.addChildNode(worldNode)
 
         // Camera behind and slightly above runner looking down track (-Z)
         let camera = SCNCamera()
