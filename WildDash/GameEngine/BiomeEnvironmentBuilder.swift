@@ -22,7 +22,6 @@ enum BiomeEnvironmentBuilder {
         roadGeo.materials = [roadMat]
         let road = SCNNode(geometry: roadGeo)
         road.position = SCNVector3(0, -0.5, 0)
-        road.receiveShadow = true
         segment.addChildNode(road)
 
         // Subtle alternating lane runner strips for sense of speed
@@ -42,7 +41,6 @@ enum BiomeEnvironmentBuilder {
             edgeGeo.materials = [edgeMat]
             let edge = SCNNode(geometry: edgeGeo)
             edge.position = SCNVector3(side * Float(trackWidth * 0.5 + 0.65), 0.10, 0)
-            edge.receiveShadow = true
             segment.addChildNode(edge)
 
             // Outer vista apron
